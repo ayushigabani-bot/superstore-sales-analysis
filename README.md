@@ -81,6 +81,6 @@ superstore-sales-analysis/
 
 An interactive one-page dashboard built from `superstore_cleaned.csv`, with 4 KPI cards, 6 charts and slicers for year, region and category. The measures (Total Sales, Total Orders, Total Customers and Average Delivery Days) are written in DAX.
 
-![Power BI Dashboard](charts/05_powerbi_dashboard.png)
+![Power BI Dashboard](05_powerbi_dashboard.png)
 
 The Power BI file is `superstore-dashboard.pbix`.
