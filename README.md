@@ -15,18 +15,20 @@ This project cleans a retail sales dataset and analyses it to find which categor
 
 ## Tools Used
 
-Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
+Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook, Power BI.
+
 
 ## Steps
 
-1. **Inspected** the data: shape, data types, summary statistics, unique values
+1. **Inspected** the data: shape, data types, summary statistics, unique values.
 2. **Cleaned** the data:
-   - Filled 11 missing Postal Codes (all Burlington, Vermont) with the verified ZIP code
-   - Removed 1 duplicate row, found by comparing all columns except Row ID
-   - Converted Order Date and Ship Date to dates (day-first format)
-3. **Created new columns:** Order Year, Order Month, Order Month Name, Delivery Days, Sales Size (High or Low, based on the median sale)
-4. **Analysed and visualised** nine questions about categories, sub-categories, regions, states, time, customers, segments, shipping and the spread of sales values
-5. **Exported** the cleaned data to `superstore_cleaned.csv`
+   - Filled 11 missing Postal Codes (all Burlington, Vermont) with the verified ZIP code.
+   - Removed 1 duplicate row, found by comparing all columns except Row ID.
+   - Converted Order Date and Ship Date to dates (day-first format).
+3. **Created new columns:** Order Year, Order Month, Order Month Name, Delivery Days, Sales Size (High or Low, based on the median sale).
+4. **Analysed and visualised** nine questions about categories, sub-categories, regions, states, time, customers, segments, shipping and the spread of sales values.
+5. **Exported** the cleaned data to `superstore_cleaned.csv`.
+6. **Built** an interactive Power BI dashboard with DAX measures, KPI cards, charts and slicers.
 
 ## Key Insights
 
@@ -58,21 +60,27 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, Jupyter Notebook
 
 ## Project Structure
 
-```
+
 superstore-sales-analysis/
 ├── analysis.ipynb
 ├── train.csv
 ├── superstore_cleaned.csv
+├── superstore-dashboard.pbix
 ├── charts/
 └── README.md
-```
+
 
 ## How to Run
 
-1. Install the libraries: `pip install pandas numpy matplotlib seaborn`
-2. Open `analysis.ipynb` in Jupyter or VS Code
-3. Run all cells from top to bottom
+1. Install the libraries: `pip install pandas numpy matplotlib seaborn'.
+2. Open `analysis.ipynb` in Jupyter or VS Code.
+3. Run all cells from top to bottom.
+4. To view the dashboard, open `superstore-dashboard.pbix` in Power BI Desktop (Windows).
 
-## Next Steps
+## Power BI Dashboard
 
-- Build an interactive Power BI dashboard from `superstore_cleaned.csv`
+An interactive one-page dashboard built from `superstore_cleaned.csv`, with 4 KPI cards, 6 charts and slicers for year, region and category. The measures (Total Sales, Total Orders, Total Customers and Average Delivery Days) are written in DAX.
+
+![Power BI Dashboard](charts/05_powerbi_dashboard.png)
+
+The Power BI file is `superstore-dashboard.pbix`.
